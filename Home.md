@@ -1,21 +1,21 @@
-[App::pod2pandoc](App-pod2pandoc.md "App::pod2pandoc")
+[App::pod2pandoc](App-pod2pandoc "wikilink")
 
-[Pandoc::Elements](Pandoc-Elements.md "Pandoc::Elements")
+[Pandoc::Elements](Pandoc-Elements "wikilink")
 
-[Pandoc::Filter](Pandoc-Filter.md "Pandoc::Filter")
+[Pandoc::Filter](Pandoc-Filter "wikilink")
 
-[Pandoc::Filter::HeaderIdentifiers](Pandoc-Filter-HeaderIdentifiers.md "Pandoc::Filter::HeaderIdentifiers")
+[Pandoc::Filter::HeaderIdentifiers](Pandoc-Filter-HeaderIdentifiers "wikilink")
 
-[Pandoc::Filter::ImagesFromCode](Pandoc-Filter-ImagesFromCode.md "Pandoc::Filter::ImagesFromCode")
+[Pandoc::Filter::ImagesFromCode](Pandoc-Filter-ImagesFromCode "wikilink")
 
-[Pandoc::Filter::Lazy](Pandoc-Filter-Lazy.md "Pandoc::Filter::Lazy")
+[Pandoc::Filter::Lazy](Pandoc-Filter-Lazy "wikilink")
 
-[Pandoc::Filter::Multifilter](Pandoc-Filter-Multifilter.md "Pandoc::Filter::Multifilter")
+[Pandoc::Filter::Multifilter](Pandoc-Filter-Multifilter "wikilink")
 
-[Pandoc::Filter::Usage](Pandoc-Filter-Usage.md "Pandoc::Filter::Usage")
+[Pandoc::Filter::Usage](Pandoc-Filter-Usage "wikilink")
 
-[Pandoc::Walker](Pandoc-Walker.md "Pandoc::Walker")
+[Pandoc::Walker](Pandoc-Walker "wikilink")
 
-[Pod::Simple::Pandoc](Pod-Simple-Pandoc.md "Pod::Simple::Pandoc")
+[Pod::Simple::Pandoc](Pod-Simple-Pandoc "wikilink")
 
-[Pod::Simple::Pandoc::Modules](Pod-Simple-Pandoc-Modules.md "Pod::Simple::Pandoc::Modules")
+[Pod::Simple::Pandoc::Modules](Pod-Simple-Pandoc-Modules "wikilink")

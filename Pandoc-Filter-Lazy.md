@@ -21,7 +21,7 @@ DESCRIPTION
 
 THIS MODULE IS DEPRECATED AND WILL BE REMOVED.
 
-This module helps creation of [Pandoc::Filter](../../Pandoc-Filter.md) with arguments given as string. The following should result in equivalent filters:
+This module helps creation of [Pandoc::Filter](Pandoc-Filter "wikilink") with arguments given as string. The following should result in equivalent filters:
 
       Pandoc::Walker::action( ... );     #  ...  as code
       Pandoc::Filter::Lazy->new( '...' ) # '...' as string
@@ -37,7 +37,7 @@ Is converted to
 METHODS
 =======
 
-In addition to the methods inherited from [Pandoc::Filter](../../Pandoc-Filter.md):
+In addition to the methods inherited from [Pandoc::Filter](Pandoc-Filter "wikilink"):
 
 error
 -----

@@ -25,7 +25,7 @@ See <https://metacpan.org/pod/distribution/Pandoc-Elements/examples/> for more e
 DESCRIPTION
 ===========
 
-Pandoc::Filter provides tools to modify the abstract syntax tree (AST) of [Pandoc](http://pandoc.org/) documents. See [Pandoc::Elements](../Pandoc-Elements.md) for AST elements that can be modified by filters.
+Pandoc::Filter provides tools to modify the abstract syntax tree (AST) of [Pandoc](http://pandoc.org/) documents. See [Pandoc::Elements](Pandoc-Elements "wikilink") for AST elements that can be modified by filters.
 
 The function interface (see ["FUNCTIONS"](#functions)) directly reads AST and format from STDIN and ARGV and prints the transformed AST to STDOUT.
 
@@ -34,7 +34,7 @@ The object oriented interface (see ["METHODS"](#methods)) requires to:
         my $filter = Pandoc::Filter->new( ... );  # create a filter object
         $filter->apply( $ast, $format );          # pass it an AST for processing
 
-If you don't need the `format` parameter, consider using the interface provided by module [Pandoc::Walker](../Pandoc-Walker.md) instead. It can be used both:
+If you don't need the `format` parameter, consider using the interface provided by module [Pandoc::Walker](Pandoc-Walker "wikilink") instead. It can be used both:
 
         transform $ast, ...;        # as function
         $ast->transform( ... );     # or as method
@@ -77,16 +77,16 @@ The following functions are exported by default.
 pandoc\_filter( @actions | %actions )
 -------------------------------------
 
-Read a single line of JSON from STDIN, apply actions on the document content and print the resulting AST as single line of JSON. [Pandoc::Filter::Usage](../Pandoc-Filter-Usage.md) is used to print filter documentation if called with command line argument `--help`, `-h`, or `-?`.
+Read a single line of JSON from STDIN, apply actions on the document content and print the resulting AST as single line of JSON. [Pandoc::Filter::Usage](Pandoc-Filter-Usage "wikilink") is used to print filter documentation if called with command line argument `--help`, `-h`, or `-?`.
 
 FILTER MODULES
 ==============
 
-[Pandoc::Filter::HeaderIdentifiers](../Pandoc-Filter-HeaderIdentifiers.md)  
+[Pandoc::Filter::HeaderIdentifiers](Pandoc-Filter-HeaderIdentifiers "wikilink")  
 
-[Pandoc::Filter::Multifilter](../Pandoc-Filter-Multifilter.md)  
+[Pandoc::Filter::Multifilter](Pandoc-Filter-Multifilter "wikilink")  
 
-[Pandoc::Filter::ImagesFromCode](../Pandoc-Filter-ImagesFromCode.md)  
+[Pandoc::Filter::ImagesFromCode](Pandoc-Filter-ImagesFromCode "wikilink")  
 
 SEE ALSO
 ========

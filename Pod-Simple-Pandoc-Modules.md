@@ -22,7 +22,7 @@ EXAMPLES
 Create GitHub Wiki pages:
 
         $modules->serialize(
-            { dir => 'wiki', ext => 'md', index => 'Home', flat => 1 },
+            { dir => 'wiki', ext => 'md', index => 'Home', wiki => 1 },
             ...
         );
 
@@ -45,8 +45,8 @@ Output file extension. Set to the value of `format` by default.
 index  
 Index filename (with or without extension). Set to `index` by default. Use a false value to disable index generation.
 
-flat  
-Don't create subdirectories in the output directory but use `-` as separator instead.
+wiki  
+Don't create subdirectories and use wiki links for references between files. instead.
 
 update  
 Generate target files even if source files have not been updated.
@@ -54,7 +54,12 @@ Generate target files even if source files have not been updated.
 quiet  
 Don't emit warnings and status information.
 
+index ( %options )
+------------------
+
+Create and return an index document as [Pandoc::Document](https://metacpan.org/pod/Pandoc::Document).
+
 SEE ALSO
 ========
 
-[pod2pandoc](https://metacpan.org/pod/pod2pandoc), [App::pod2pandoc](../../../App-pod2pandoc.md), [Pod::Simple::Pandoc](../../../Pod-Simple-Pandoc.md)
+[pod2pandoc](https://metacpan.org/pod/pod2pandoc), [App::pod2pandoc](App-pod2pandoc "wikilink"), [Pod::Simple::Pandoc](Pod-Simple-Pandoc "wikilink")

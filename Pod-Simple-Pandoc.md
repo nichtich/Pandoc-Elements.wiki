@@ -19,7 +19,7 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-This module converts POD format documentation ([perlpod](https://metacpan.org/pod/perlpod)) to the document model used by [Pandoc](http://pandoc.org/). The result object can be accessed with methods of [Pandoc::Elements](../../Pandoc-Elements.md) and emitted as JSON for further processing to other document formats (HTML, Markdown, LaTeX, PDF, EPUB, docx, ODT, man…).
+This module converts POD format documentation ([perlpod](https://metacpan.org/pod/perlpod)) to the document model used by [Pandoc](http://pandoc.org/). The result object can be accessed with methods of [Pandoc::Elements](Pandoc-Elements "wikilink") and emitted as JSON for further processing to other document formats (HTML, Markdown, LaTeX, PDF, EPUB, docx, ODT, man…).
 
 The command line script [pod2pandoc](https://metacpan.org/pod/pod2pandoc) makes use of this module, for instance to directly convert to PDF:
 
@@ -60,7 +60,7 @@ Recursively looks for `.pm` and `.pod` files in a given directory and parses the
 parse\_modules( \[ $directory \], %options )
 --------------------------------------------
 
-Same as method `parse_dir` but returns a [Pod::Simple::Pandoc::Modules](../../Pod-Simple-Pandoc-Modules.md) instance that maps module names to [Pandoc::Document](https://metacpan.org/pod/Pandoc::Document) instances. The source directory can also be specified with option `source`. Option `quiet` disables warnings for skipped files. See module [Pod::Simple::Pandoc::Modules](../../Pod-Simple-Pandoc-Modules.md) for further usage.
+Same as method `parse_dir` but returns a [Pod::Simple::Pandoc::Modules](Pod-Simple-Pandoc-Modules "wikilink") instance that maps module names to [Pandoc::Document](https://metacpan.org/pod/Pandoc::Document) instances. The source directory can also be specified with option `source`. Option `quiet` disables warnings for skipped files. See module [Pod::Simple::Pandoc::Modules](Pod-Simple-Pandoc-Modules "wikilink") for further usage.
 
 MAPPING
 =======

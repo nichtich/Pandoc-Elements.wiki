@@ -32,7 +32,7 @@ FUNCTIONS
 pod2pandoc( \\@input, \[ \\%options, \] \\@arguments )
 ------------------------------------------------------
 
-Processed input files with given options (`data-sections`, `podurl`, `ext`, `flat`, `update`, and `quiet`, see script [pod2pandoc](https://metacpan.org/pod/pod2pandoc) for documentation) . Additional arguments are passed to `pandoc` executable via module [Pandoc](https://metacpan.org/pod/Pandoc).
+Processed input files with given options (`data-sections`, `podurl`, `ext`, `wiki`, `update`, and `quiet`, see script [pod2pandoc](https://metacpan.org/pod/pod2pandoc) for documentation) . Additional arguments are passed to `pandoc` executable via module [Pandoc](https://metacpan.org/pod/Pandoc).
 
 Input can be either files and/or module names or directories to recursively search for `.pm` and `.pod` files. If no input is specified, Pod is read from STDIN. When processing directories, the last input directory is used as output directory.
 
@@ -46,6 +46,6 @@ Parses options and input arguments from given command line arguments. May termin
 SEE ALSO
 ========
 
-This module is based on [Pod::Simple::Pandoc](../Pod-Simple-Pandoc.md), [Pod::Simple::Pandoc::Modules](../Pod-Simple-Pandoc-Modules.md) that use [Pandoc::Element](https://metacpan.org/pod/Pandoc::Element) und [Pandoc](https://metacpan.org/pod/Pandoc).
+This module is based on [Pod::Simple::Pandoc](Pod-Simple-Pandoc "wikilink"), [Pod::Simple::Pandoc::Modules](Pod-Simple-Pandoc-Modules "wikilink") that use [Pandoc::Element](https://metacpan.org/pod/Pandoc::Element) und [Pandoc](https://metacpan.org/pod/Pandoc).
 
 See [Pod::Simple::HTMLBatch](https://metacpan.org/pod/Pod::Simple::HTMLBatch), [Pod::ProjectDocs](https://metacpan.org/pod/Pod::ProjectDocs), [Pod::POM::Web](https://metacpan.org/pod/Pod::POM::Web), and [Pod::HtmlTree](https://metacpan.org/pod/Pod::HtmlTree) for other modules for batch conversion of Perl documentation.

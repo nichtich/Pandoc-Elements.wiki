@@ -37,7 +37,7 @@ DESCRIPTION
 
 Pandoc::Elements provides utility functions to parse, serialize, and modify abstract syntax trees (AST) of [Pandoc](http://pandoc.org/) documents. Pandoc can convert this data structure to many other document formats, such as HTML, LaTeX, ODT, and ePUB.
 
-See also module [Pandoc::Filter](../Pandoc-Filter.md), command line script [pod2pandoc](https://metacpan.org/pod/pod2pandoc), and the internal modules [Pandoc::Walker](../Pandoc-Walker.md) and [Pod::Simple::Pandoc](../Pod-Simple-Pandoc.md).
+See also module [Pandoc::Filter](Pandoc-Filter "wikilink"), command line script [pod2pandoc](https://metacpan.org/pod/pod2pandoc), and the internal modules [Pandoc::Walker](Pandoc-Walker "wikilink") and [Pod::Simple::Pandoc](Pod-Simple-Pandoc "wikilink").
 
 PANDOC VERSIONS
 ===============
@@ -149,15 +149,15 @@ True if the element is a [Document element](#document-element)
 
 ### walk(…)
 
-Walk the element tree with [Pandoc::Walker](../Pandoc-Walker.md)
+Walk the element tree with [Pandoc::Walker](Pandoc-Walker "wikilink")
 
 ### query(…)
 
-Query the element to extract results with [Pandoc::Walker](../Pandoc-Walker.md)
+Query the element to extract results with [Pandoc::Walker](Pandoc-Walker "wikilink")
 
 ### transform(…)
 
-Transform the element tree with [Pandoc::Walker](../Pandoc-Walker.md)
+Transform the element tree with [Pandoc::Walker](Pandoc-Walker "wikilink")
 
 ### string
 
@@ -189,7 +189,7 @@ Get all attributes (id, class, and key-value pairs) as new [Hash::MultiValue](ht
 
 ### id
 
-Get or set the identifier. See also [Pandoc::Filter::HeaderIdentifiers](../Pandoc-Filter-HeaderIdentifiers.md) for utility functions to handle [Header](#header) identifiers.
+Get or set the identifier. See also [Pandoc::Filter::HeaderIdentifiers](Pandoc-Filter-HeaderIdentifiers "wikilink") for utility functions to handle [Header](#header) identifiers.
 
 ### class
 

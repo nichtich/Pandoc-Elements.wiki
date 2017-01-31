@@ -13,7 +13,7 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-This [Pandoc::Filter](../../Pandoc-Filter.md) adds identifier attributes ([id](../../Pandoc-Elements.md#id)) to all [Headers](../../Pandoc-Elements.md#Header) elements. It uses the same algorithm as internally used by pandoc. The module also exports function `header_identifier` to calculate an identifier from a list of elements.
+This [Pandoc::Filter](Pandoc-Filter "wikilink") adds identifier attributes ([Pandoc::Elements](Pandoc-Elements#id "wikilink")) to all [Pandoc::Elements](Pandoc-Elements#Header "wikilink") elements. It uses the same algorithm as internally used by pandoc. The module also exports function `header_identifier` to calculate an identifier from a list of elements.
 
 FUNCTIONS
 =========
@@ -21,7 +21,7 @@ FUNCTIONS
 header\_identifier( $content \[, $ids \] )
 ------------------------------------------
 
-Returns an identifier for a given list of [inlines](../../Pandoc-Elements.md#INLINE ELEMENTS) or string (`$content`). Optionally takes into account and updates existing ids, given as hash reference mapping identifier to usage count (`$ids`).
+Returns an identifier for a given list of [Pandoc::Elements](Pandoc-Elements#INLINE ELEMENTS "wikilink") or string (`$content`). Optionally takes into account and updates existing ids, given as hash reference mapping identifier to usage count (`$ids`).
 
 METHODS
 =======
@@ -29,7 +29,7 @@ METHODS
 apply( $element \[, $ids \] )
 -----------------------------
 
-Add identifiers to all [Header](../../Pandoc-Elements.md#Header) elements found at a given element (typically a [Document](../../Pandoc-Elements.md#Document). A hash reference of existing identifier counts (or an empty hash to get the new counts) can be passed in addition.
+Add identifiers to all [Pandoc::Elements](Pandoc-Elements#Header "wikilink") elements found at a given element (typically a [Pandoc::Elements](Pandoc-Elements#Document "wikilink"). A hash reference of existing identifier counts (or an empty hash to get the new counts) can be passed in addition.
 
 CHARACTER PROPERTIES
 ====================

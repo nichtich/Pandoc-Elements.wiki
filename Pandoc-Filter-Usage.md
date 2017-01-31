@@ -6,7 +6,7 @@ Pandoc::Filter::Usage - print filter documentation from embedded Pod
 DESCRIPTION
 ===========
 
-This module provides the function `pod2usage` as replacement for `pod2usage` to get and print documentation of a filter script. The function is called automatically by ["pandoc\_filter" in Pandoc::Filter](../../Pandoc-Filter.md#pandoc_filter). If your filter does not use this function, execute `pod2usage` like this:
+This module provides the function `pod2usage` as replacement for `pod2usage` to get and print documentation of a filter script. The function is called automatically by [Pandoc::Filter](Pandoc-Filter#pandoc_filter "wikilink"). If your filter does not use this function, execute `pod2usage` like this:
 
       my %opt;
       Getopt::Long::GetOptions(\%opt, 'help|?');
@@ -18,7 +18,7 @@ FUNCTIONS
 pod2usage \[ %options | { %options } \]
 ---------------------------------------
 
-Print filter documentation parsed with [Pod::Simple::Pandoc](../../Pod-Simple-Pandoc.md) from its script and exit.
+Print filter documentation parsed with [Pod::Simple::Pandoc](Pod-Simple-Pandoc "wikilink") from its script and exit.
 
 to  
 Output format (`json`, `markdown`, `html`…) to print documentation with pandoc. By default the documentation is printed with [Pod::Text](https://metacpan.org/pod/Pod::Text) instead.

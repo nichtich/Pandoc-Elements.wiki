@@ -31,7 +31,7 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-This module provides utility functions to traverse the abstract syntax tree (AST) of a pandoc document (see [Pandoc::Elements](../Pandoc-Elements.md) for documentation of AST elements).
+This module provides utility functions to traverse the abstract syntax tree (AST) of a pandoc document (see [Pandoc::Elements](Pandoc-Elements "wikilink") for documentation of AST elements).
 
 Document elements are passed to action functions by reference, so *don't shoot yourself in the foot* by trying to directly modify the element. Traversing a single element is not reliable neither, so put the element in an array reference if needed. For instance to replace links in headers only by their link text content:
 
@@ -41,7 +41,7 @@ Document elements are passed to action functions by reference, so *don't shoot y
             };
         };
 
-See also [Pandoc::Filter](../Pandoc-Filter.md) for an object oriented interface to transformations.
+See also [Pandoc::Filter](Pandoc-Filter "wikilink") for an object oriented interface to transformations.
 
 FUNCTIONS
 =========
@@ -61,12 +61,12 @@ Walks an abstract syntax tree and calls an action on every element or every elem
 
 If and only if the action function returns `\undef` the current element is not traversed further.
 
-See also function `pandoc_walk` exported by [Pandoc::Filter](../Pandoc-Filter.md).
+See also function `pandoc_walk` exported by [Pandoc::Filter](Pandoc-Filter "wikilink").
 
 query( $ast, … )
 ----------------
 
-Walks an abstract syntax tree and applies one or multiple query functions to extract results. The query function is expected to return a list or `\undef`. The combined query result is returned as array reference. For instance the `string` method of [Pandoc::Elements](../Pandoc-Elements.md) is implemented as following:
+Walks an abstract syntax tree and applies one or multiple query functions to extract results. The query function is expected to return a list or `\undef`. The combined query result is returned as array reference. For instance the `string` method of [Pandoc::Elements](Pandoc-Elements "wikilink") is implemented as following:
 
         join '', @{
             query( $ast, {
@@ -79,7 +79,7 @@ transform( $ast, … )
 
 Walks an abstract syntax tree and applies an action on every element, or every element of given name(s), to either keep it (if the action returns `undef` or `\undef`), remove it (if it returns an empty array reference), or replace it with one or more elements (returned by array reference or as single value).
 
-See also function `pandoc_filter` exported by [Pandoc::Filter](../Pandoc-Filter.md).
+See also function `pandoc_filter` exported by [Pandoc::Filter](Pandoc-Filter "wikilink").
 
 COPYRIGHT AND LICENSE
 =====================

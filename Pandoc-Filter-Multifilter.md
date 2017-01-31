@@ -32,6 +32,6 @@ Find a filter by its name an an optional Pandoc `$DATA_DIR` (`~/.pandoc` by defa
 apply\_filter( $doc, $format, @filter )
 ---------------------------------------
 
-Apply a filter, given by its command line arguments, to a Pandoc [Document](../../Pandoc-Elements.md#Document) element and return a transformed Document or throw an exception on error. Can be called like this:
+Apply a filter, given by its command line arguments, to a Pandoc [Pandoc::Elements](Pandoc-Elements#Document "wikilink") element and return a transformed Document or throw an exception on error. Can be called like this:
 
       apply_filter( $doc, $format, find_filter( $name ) );
