@@ -1,0 +1,60 @@
+NAME
+====
+
+Pod::Simple::Pandoc::Modules - set of parsed documentation of Perl modules
+
+SYNOPSIS
+========
+
+      use Pod::Simple::Pandoc;
+
+      my $modules = Pod::Simple::Pandoc->new->parse_modules('lib');
+      $modules->serialize( { target => 'doc' }, '--template' => '...' ] ); # TODO
+
+DESCRIPTION
+===========
+
+Module to serialize Pod from a set of parsed Perl or Pod files. Can be configured via templates, document rewriting etc. and used with many output formats (html, markdown, and rst to be embedded in static site generators such as Jekyll).
+
+EXAMPLES
+========
+
+Create GitHub Wiki pages:
+
+        $modules->serialize(
+            { dir => 'wiki', ext => 'md', index => 'Home', flat => 1 },
+            ...
+        );
+
+METHODS
+=======
+
+serialize ( \[ $dir \] \[, \\%options \] \[, @args \] )
+-------------------------------------------------------
+
+Serialize a set of modules into a given directory.
+
+This method is experimental and may change!
+
+dir  
+Output directory.
+
+ext  
+Output file extension. Set to the value of `format` by default.
+
+index  
+Index filename (with or without extension). Set to `index` by default. Use a false value to disable index generation.
+
+flat  
+Don't create subdirectories in the output directory but use `-` as separator instead.
+
+update  
+Generate target files even if source files have not been updated.
+
+quiet  
+Don't emit warnings and status information.
+
+SEE ALSO
+========
+
+[pod2pandoc](https://metacpan.org/pod/pod2pandoc), [App::pod2pandoc](../../../App-pod2pandoc.md), [Pod::Simple::Pandoc](../../../Pod-Simple-Pandoc.md)
